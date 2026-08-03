@@ -1,0 +1,4 @@
+In Bash Linux se scriu comenzile:
+
+$ g++ nume_program.cpp -o nume_program.out $(fltk-config --cxxflags --ldflags)
+$ ./nume_program.out
