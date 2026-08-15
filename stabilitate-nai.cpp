@@ -200,8 +200,8 @@ const char* text;    // variabila in care scriu textele din boxuri
 int dx = 0, dy = 0;  // pt. calculat lungimea si latimea textului dintr-un Box
 
 
-Fl_Window win(1400, 800, "Stabilitate NaI-LMRI");
-Fl_Scroll scroll(0, 0, 1400, 800);
+Fl_Window win(1200, 700, "Stabilitate NaI-LMRI");
+Fl_Scroll scroll(0, 0, 1200, 700);
 scroll.type(Fl_Scroll::VERTICAL);
 
 fl_font(FL_HELVETICA, FL_NORMAL_SIZE);
