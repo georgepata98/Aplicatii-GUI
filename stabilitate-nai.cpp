@@ -152,10 +152,10 @@ void calculate(Fl_Widget*, void*) {
         double m_ufond1 = (f_r1 / (m_r1 - f_r1)) * f_snproc1;
 
         // CALCUL ACTIVITATEA CARE SE TRECE IN NaI.csv:
-        double activitate0 = 3220.0;     // activitatea la t0 (cele 2 valori se trec in Boxul din Header)
-        double inc_activitate0 = 96.0;   // inc. la t0 pt. k=2
+        double activitate0 = 3220.21;     // activitatea la t0 (cele 2 valori se trec in Boxul din Header)
+        double inc_activitate0 = 96.06;   // inc. la t0 pt. k=2
         double activitate1 = ( (m_r1/(1-0.00001*m_r1)-f_r1)*activitate0 ) / ( m_r0/(1-0.00001*m_r0)-f_r0 );
-        double inc_activitate1 = 2 * sqrt( pow((inc_activitate0/activitate0)/2,2) + pow(m_snproc1,2) + pow(m_ufond1,2) + pow(m_snproc0,2) + pow(m_ufond0,2) );
+        double inc_activitate1 = activitate1 * 2 * sqrt( pow((inc_activitate0/activitate0)/2,2) + pow(m_snproc1,2) + pow(m_ufond1,2) + pow(m_snproc0,2) + pow(m_ufond0,2) );
 
         // Completare Fl_Output's:
         medie_fond_t0->value(to_string(f_med0).c_str());
