@@ -186,6 +186,8 @@ void calculate(Fl_Widget*, void*) {
 
         activitate_t1_nr->value(to_string(activitate1).c_str());
         inc_activitate_t1_nr->value(to_string(inc_activitate1).c_str());
+
+        warning_msg->label("");
     }
     else warning_msg->label("COMPLETATI TOATE CAMPURILE !!");
 }
