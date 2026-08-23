@@ -1,4 +1,13 @@
-In Bash Linux se scriu comenzile:
+I.  In Bash Linux se scriu comenzile:
 
 $ g++ nume_program.cpp -o nume_program.out $(fltk-config --cxxflags --ldflags)
 $ ./nume_program.out
+
+
+II.  Pentru compilare pe Windows cu CMake (din folderul \build creat in program):
+
+$ cmake .. -G "Visual Studio 17 2022" -A x64 -DCMAKE_PREFIX_PATH="C:\FLTK"
+$ cmake --build . --config Release
+
+Executabilul .exe va fi in folderul \Release.
+Daca FLTK bin este adaugat in Path, se poate omite -DCMAKE_PREFIX_PATH="C:\FLTK".
